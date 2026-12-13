@@ -1,3 +1,5 @@
+![PHEREM SICARIO](banner.jpg)
+
 # PHEREM SICARIO
 
 GTA V & LSPDFR graphics, ReShade presets, and gameplay mods.
