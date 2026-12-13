@@ -4,7 +4,7 @@
 
 # PHEREM SICARIO
 
-### $\color{#FF2A2A}{\text{Plugins \& Graphics for GTA V / LSPDFR}}$
+### 🔴 Plugins & Graphics for GTA V / LSPDFR
 
 [![Patreon](https://img.shields.io/badge/Patreon-pherem-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/pherem)
 [![YouTube](https://img.shields.io/badge/YouTube-Pherem-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/Pherem)
@@ -18,7 +18,7 @@
 
 ---
 
-## $\color{#FF2A2A}{\text{About}}$
+## 🔴 About
 
 I'm Mike, the creator behind **PHEREM SICARIO**. I make plugins and
 graphics for GTA V and LSPDFR: the Apex Visuals graphics bundle, ReShade
@@ -32,7 +32,7 @@ private while it's in development.
 
 ---
 
-## $\color{#00B7FF}{\text{Projects}}$
+## 🔵 Projects
 
 | Project | What it is | Platform |
 |---|---|---|
@@ -45,7 +45,7 @@ private while it's in development.
 
 ---
 
-## $\color{#00E5C7}{\text{Built with}}$
+## 🟢 Built with
 
 <div align="center">
 
