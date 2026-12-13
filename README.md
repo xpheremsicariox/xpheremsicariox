@@ -8,6 +8,18 @@ I build the **Apex** and **Impulse** lines: graphics bundles, ReShade
 presets for Story Mode and FiveM, and tactical gameplay enhancements for
 LSPDFR patrols.
 
+## About
+
+I'm Mike, the creator behind PHEREM SICARIO. I make plugins and graphics
+for GTA V and LSPDFR: the Apex Visuals graphics bundle, ReShade preset
+packs for Story Mode and FiveM, and ApexTactics gameplay enhancements for
+patrol. I'm currently building ApexHookV, an independent plugin runtime
+for GTA V Legacy Story Mode.
+
+New releases, downloads, and setup guides are on Patreon, where IMPULSE
+members get every shop product included. Most code here stays private
+while it's in development.
+
 ## Projects
 
 - **Apex Visuals** — graphics & enhancement bundle for GTA V
